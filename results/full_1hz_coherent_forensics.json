@@ -1,0 +1,48 @@
+{
+  "full_capture_coherent_fft_resolution_hz": 1.0,
+  "coherent_noise_floor_dbfs": -66.24,
+  "all_detected_emitters_above_16db": [
+    {
+      "exact_freq_hz": -88330.0,
+      "peak_amp_dbfs": -21.01,
+      "coherent_snr_1hz_db": 45.23,
+      "occupied_bins_1hz": 3
+    },
+    {
+      "exact_freq_hz": -32.0,
+      "peak_amp_dbfs": -49.78,
+      "coherent_snr_1hz_db": 16.46,
+      "occupied_bins_1hz": 1
+    },
+    {
+      "exact_freq_hz": 5.0,
+      "peak_amp_dbfs": -41.84,
+      "coherent_snr_1hz_db": 24.4,
+      "occupied_bins_1hz": 32
+    },
+    {
+      "exact_freq_hz": 59.0,
+      "peak_amp_dbfs": -49.85,
+      "coherent_snr_1hz_db": 16.39,
+      "occupied_bins_1hz": 1
+    },
+    {
+      "exact_freq_hz": 11294.0,
+      "peak_amp_dbfs": -24.14,
+      "coherent_snr_1hz_db": 42.11,
+      "occupied_bins_1hz": 4
+    },
+    {
+      "exact_freq_hz": 147210.0,
+      "peak_amp_dbfs": -23.84,
+      "coherent_snr_1hz_db": 42.4,
+      "occupied_bins_1hz": 4
+    }
+  ],
+  "signal2_direct_phase_lock": {
+    "exact_freq_hz": -32.0,
+    "coherent_snr_db": -0.31,
+    "polarity_flips": 99,
+    "verdict": "MODULATED_SIGNAL"
+  }
+}

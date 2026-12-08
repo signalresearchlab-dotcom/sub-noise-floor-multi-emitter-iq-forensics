@@ -1,0 +1,42 @@
+{
+  "target_file": "weak.cf32 (1,000,000 samples @ 1.0 MHz)",
+  "complete_emitter_inventory": [
+    {
+      "emitter_id": "E1",
+      "freq_offset_hz": -88330.0,
+      "coherent_snr_1hz_db": 45.23,
+      "type": "Unmodulated CW Beacon #1"
+    },
+    {
+      "emitter_id": "E2",
+      "freq_offset_hz": 0.0,
+      "coherent_snr_1hz_db": 24.4,
+      "type": "Buried Baseband Data Signal (~50 baud BPSK/OOK)"
+    },
+    {
+      "emitter_id": "E3",
+      "freq_offset_hz": 11294.0,
+      "coherent_snr_1hz_db": 42.11,
+      "type": "Unmodulated CW Beacon #2"
+    },
+    {
+      "emitter_id": "E4",
+      "freq_offset_hz": 147210.0,
+      "coherent_snr_1hz_db": 42.4,
+      "type": "Unmodulated CW Beacon #3"
+    }
+  ],
+  "hidden_0hz_signal_demodulation": {
+    "carrier_phase_rad": 0.6304,
+    "in_phase_snr_db": 13.55,
+    "optimal_symbol_rate_baud": 50.0,
+    "samples_per_symbol_at_500hz": 10,
+    "total_recovered_symbols": 48,
+    "bpsk_bits": "111111000011111110100011111001011101111100000000",
+    "bpsk_hex": "FC3FA3E5DF00",
+    "bpsk_ascii": ".?....",
+    "ook_bits": "111111000011111110100011111001111111111100000000",
+    "ook_hex": "FC3FA3E7FF00",
+    "ook_ascii": ".?...."
+  }
+}
