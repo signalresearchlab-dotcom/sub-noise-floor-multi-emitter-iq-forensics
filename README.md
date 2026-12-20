@@ -26,3 +26,7 @@ An end-to-end Electronic Warfare (EW) / SIGINT reverse-engineering case study de
 pip install numpy pytest
 pytest -v
 ```
+
+## Consulting, Custom R&D & Collaboration
+
+![Signal Research Lab — Consulting & Collaboration](SIGNAL_RESEARCH_LAB_SERVICES.png)
