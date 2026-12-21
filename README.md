@@ -29,4 +29,4 @@ pytest -v
 
 ## Consulting, Custom R&D & Collaboration
 
-![Signal Research Lab — Consulting & Collaboration](SIGNAL_RESEARCH_LAB_SERVICES.png)
+![Signal Research Lab — Consulting & Collaboration](https://github.com/signalresearchlab-dotcom)
